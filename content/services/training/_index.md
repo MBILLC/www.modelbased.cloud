@@ -2,6 +2,17 @@
 title: Training
 ---
 
+## NAFEMS e-learning course: Introduction to System Simulation with Modelica
+
+Hubertus Tummescheit teaches the NAFEMS e-learning course
+[Introduction to System Simulation with Modelica](https://www.nafems.org/training/e-learning/introduction-to-system-simulation-with-modelica/).
+It is an introduction for engineers who are new to system simulation or new to Modelica, given in four live online sessions of about 90 minutes each,
+which can be attended live or streamed on demand. The course is tool independent. Dates and registration are on the
+[NAFEMS course page](https://www.nafems.org/training/e-learning/introduction-to-system-simulation-with-modelica/).
+
+Already registered? The page [Modelica Tools for the NAFEMS Course](/services/training/modelica-tools/) explains how to get a free or
+evaluation version of a Modelica tool before the first session.
+
 ## Training Courses
 
 MBI provides training for Modelica, Model Based Design, all Modelica Association open standards, and for Modelon Impact including most of the Modelon Impact Libraries. 
@@ -35,8 +46,6 @@ Courses are designed for two different audiences, with a different syllabus for 
 
  1. For engineers experienced in system simulation, with a full focus on the Modelica language and the efficient usage of the library and tool ecosystem
  1. For beginners in system simulation, with an introduction to system simulation principles and the Modelica language and necessary tools. 
-
-<!-- Add comment about NAFEMS with links soon-ish-->
 
 ## Modelica Tool options
 

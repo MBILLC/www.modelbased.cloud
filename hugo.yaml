@@ -3,6 +3,11 @@ title: Model Based Innovation LLC
 theme: ma-hugo-theme
 ignoreLogs:
   - warning-goldmark-raw-html
+security:
+  # Hugo >= 0.170 denies text/html content files by default;
+  # content/_index.html (the home page) needs it.
+  allowContent:
+    - '! ^text/org$'
 params:
   logo: /images/LogoWhiteFont.svg
   favicon: /images/MBI-favicon.svg  

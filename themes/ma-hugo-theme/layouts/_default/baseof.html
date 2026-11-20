@@ -11,7 +11,10 @@
   <meta http-equiv="refresh" content="0; url={{ .Params.redirect_url }}">
   {{ end }}
   
-  {{ $modelica := resources.Get "scss/mbi.scss" | css.Sass (dict "outputStyle" "compressed") | fingerprint }}
+  {{/* Bootstrap 5.3 still uses @import and global color/math functions; it can't be
+       loaded with @use until Bootstrap 6, so silence those Dart Sass deprecations. */}}
+  {{ $sassOpts := dict "outputStyle" "compressed" "silenceDeprecations" (slice "import" "global-builtin" "color-functions" "if-function") }}
+  {{ $modelica := resources.Get "scss/mbi.scss" | css.Sass $sassOpts | fingerprint }}
   <link rel="stylesheet" href="{{ $modelica.RelPermalink }}">
   <link rel="stylesheet" href="/font-awesome/css/all.css">
   
