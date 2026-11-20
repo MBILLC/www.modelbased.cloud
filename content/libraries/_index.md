@@ -40,11 +40,36 @@ Combine models from any library with other libraries: Modelica libraries tend to
 {{< responsive-image src="images/ProcessControl.webp" alt="IndustrialProcessControl" >}}
 
 {{< /block-left-aligned >}}
-{{< block-left-aligned >}}
-One advantage of the Modelica community is the availability of a number of high-quality open source libraries. MBI LLC supports the maintenance and improvement of some of these libraries, and makes sure that they are fully Modelica compliant and 100% cross-tool compatible. If you are discovering an open source library that covers your needs, MBI offers commercial support and development of improvements to such a library. Note that due to the open source nature, improvements should flow back to the upstream library source and available to the general public. Some libraries have been developed mostly for didactic purposes and are primarily aimed at students for getting started. 
-<br>
+{{< block-left-aligned title="The Industrial Control Library">}}
 
-If and existing open source library does not fulfill your needs, MBI has a broad portfolio of high-quality commercial libraries available that supported, maintained, und have receptive developers that are available to develop private and general availability add-ons to those libraries. 
+
+One advantage of the Modelica community is the availability of a number of high-quality open source libraries. MBI LLC supports the maintenance and improvement of some of these libraries, 
+and makes sure that they are fully Modelica compliant and 100% cross-tool compatible. If you are discovering an open source library that covers your needs, MBI offers commercial support 
+and development of improvements to such a library. Note that due to the open source nature, improvements should flow back to the upstream library source and available to the general public. 
+Some libraries have been developed mostly for didactic purposes and are primarily aimed at students for getting started. 
+<br>
+The Industrial Control Library is one such library with a good starting point. MBI improved the documentation, fixed bugs, added examples, and is responsive to any bug reports filed. We 
+coordiante with the upstream library owners about pull requests. However, universities don't have the bandwidth and funding to to review PRs regularly, so the latest and most thoroughly tested
+version is available on our website: [Industrial Control Library](). In Modelon Impact, you can directly import it as a project. 
+
+If and existing open source library does not fulfill your needs, MBI has a broad portfolio of high-quality commercial libraries available that supported, maintained, und have 
+receptive developers that are available to develop private and general availability add-ons to those libraries. 
+{{< /block-left-aligned >}}
+{{< /content-container >}}
+{{< content-container >}}
+{{< block-left-aligned >}}
+{{< responsive-image src="images/RequirementsLib1.webp" alt="Requirements Library" >}}
+
+{{< /block-left-aligned >}}
+{{< block-left-aligned title="The Requirements Library">}}
+The Requirements library is a Modelica package for stating requirements formally and for judging a simulation against them. Its blocks implement a temporal logic over simulated signals: time locators select the periods in which a requirement applies, 
+check blocks evaluate conditions in fixed or sliding windows, and a verdict type records whether a requirement was violated, satisfied or never decided. The structure descends from the Modelica_Requirements library presented in 2015, which in turn follows 
+the FORM-L language developed at EDF, where a requirement has a where, a when, a what and a how well. FORM-L has been superceded by CRML, also developed by EDF, during the same research project in which the original Modelica_Requirements Library was developed. 
+The current Library has been updated to the principles presented in the CRML language, but does not directly interface with it. Beyond conditions on transient signals, the library offers spectral checks (FFT), step-response metrics, 
+requirements checking for steady-state design, eigenvalue checks over a linearization, and violation statistics for long runs, that is, how often, for how long and by how much a requirement was violated.
+<br>
+A tool to integrate the Requirements Library into an agent driven, highly automated requirements verification process is available commercially from MBI. It is currently in alpha-testing and availabel on request for selected customers. It conects with all commercial 
+Requirements Management tools that support import and export of requirements in the standard REQIF exchange xml format. 
 {{< /block-left-aligned >}}
 {{< /content-container >}}
 
