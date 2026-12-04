@@ -50,10 +50,12 @@ Some libraries have been developed mostly for didactic purposes and are primaril
 <br>
 The Industrial Control Library is one such library with a good starting point. MBI improved the documentation, fixed bugs, added examples, and is responsive to any bug reports filed. We 
 coordiante with the upstream library owners about pull requests. However, universities don't have the bandwidth and funding to to review PRs regularly, so the latest and most thoroughly tested
-version is available on our website: [Industrial Control Library](). In Modelon Impact, you can directly import it as a project. 
+version is available on the library's own site, linked below. In Modelon Impact, you can directly import it as a project. 
 
 If and existing open source library does not fulfill your needs, MBI has a broad portfolio of high-quality commercial libraries available that supported, maintained, und have 
 receptive developers that are available to develop private and general availability add-ons to those libraries. 
+<br>
+The library site <a href="https://industrialcontrol.modelbased.cloud">industrialcontrol.modelbased.cloud</a> documents the current release: every class of the library and of its test library with its parameters and documentation, the release notes, the BSD 3-Clause license, and the regression test report of the release, run on Modelon Impact, with the result of every check.
 {{< /block-left-aligned >}}
 {{< /content-container >}}
 {{< content-container >}}
@@ -70,6 +72,8 @@ requirements checking for steady-state design, eigenvalue checks over a lineariz
 <br>
 A tool to integrate the Requirements Library into an agent driven, highly automated requirements verification process is available commercially from MBI. It is currently in alpha-testing and availabel on request for selected customers. It conects with all commercial 
 Requirements Management tools that support import and export of requirements in the standard REQIF exchange xml format. 
+<br>
+The library site <a href="https://requirements.modelbased.cloud">requirements.modelbased.cloud</a> documents the current release: every class of the library with its parameters and documentation, the User's Guide and release notes, the BSD 3-Clause license, and the regression test report of the release, run on Modelon Impact, with the result of every check.
 {{< /block-left-aligned >}}
 {{< /content-container >}}
 
