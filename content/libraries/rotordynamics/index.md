@@ -104,6 +104,31 @@ lines in one model, with an axial load path that carries a vertical machine's we
 
 ---
 
+### 3D Visualization
+
+{{< content-container >}}
+{{< block-left-aligned >}}
+<div style="width:50%;margin:0 auto">
+{{< responsive-image src="images/rotordynamics/rd-planetary-3d.webp" alt="NREL GRC wind-turbine planetary stage in 3D: sun, three planets and ring gear with involute teeth" >}}
+</div>
+{{< /block-left-aligned >}}
+{{% block-left-aligned %}}
+Any RotorDynamics model can be watched in 3D in Modelon Impact. One switch in the World,
+`enableAnimation`, draws the shafts, rotors, bearings and gears from the model's own parameters
+and the angles the simulation computes. The drawing adds no equation to the physics, so the
+animation shows exactly what was simulated.
+
+Gears are drawn with real involute teeth. The custom function `generate_gear_geometry`, run on
+a model in Modelon Impact, generates a tooth mesh for every gear from its gear parameters: spur
+and helical, double-helical, bevel and hypoid, worm and rack. Without the meshes, gears are
+drawn as pitch surfaces. The picture shows the planetary stage of the NREL Gearbox Reliability
+Collaborative (GRC) wind-turbine gearbox, with the sun, three planets and the ring gear, about
+one metre across.
+{{% /block-left-aligned %}}
+{{< /content-container >}}
+
+---
+
 ### Fault Models for Diagnostic Data
 
 {{< content-container >}}
@@ -147,12 +172,12 @@ Other fault and excitation mechanisms in the library:
 
 #### IMS Bearing Run-to-Failure Rig
 
-A reconstruction of the IMS / University of Cincinnati endurance rig (NASA PCoE dataset): four
+A reconstruction of the IMS / University of Cincinnati endurance rig (NASA's Prognostics Center of Excellence dataset): four
 bearings on one shaft, a 13.3 kN radial preload, one accelerometer per housing. The pedestal,
 shaft mass and fault impulse were calibrated against the real accelerometer recordings, bringing
 the simulated-to-measured RMS ratio from 96×–737× down to **0.84×–1.03×** across all four
 channels. The calibration also found that one bearing needed an extra degree of freedom — an
-outer-ring resonance near the dataset's own BPFO — rather than a retuned damper.
+outer-ring resonance near the dataset's own BPFO (Ball Pass Frequency Outer) — rather than a retuned damper.
 
 {{% /block-left-aligned %}}
 {{< /content-container >}}
